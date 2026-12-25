@@ -1,0 +1,15 @@
+{
+  "description": "Bloxorz - roll the 1x1x2 block and stand it on the goal hole (three.js)",
+  "devDependencies": {
+    "@playwright/test": "^1.63.0"
+  },
+  "license": "MIT",
+  "name": "bloxorz-web",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "test": "node --test",
+    "test:e2e": "playwright test"
+  },
+  "version": "1.0.0"
+}
