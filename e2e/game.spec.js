@@ -60,7 +60,7 @@ test('deals a normal level: 3D canvas renders, stats and par shown, v1 shell cac
     const shot = await page.locator('#board').screenshot();
     expect(shot.length).toBeGreaterThan(8000);
     const sw = await page.evaluate(async () => (await fetch('sw.js')).text());
-    expect(sw).toContain("'bloxorz-v1'");
+    expect(sw).toContain("'bloxorz-v2'");
     expect(sw).toContain('three.min.js');
     expect(sw).toContain('apple-touch-icon.png');
 });
